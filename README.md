@@ -42,7 +42,7 @@ Nothing to install. Helix compiles with the C# compiler that is part of Windows.
 
        powershell -ExecutionPolicy Bypass -File build.ps1
 
-That writes `bin\Helix.exe` and runs the self-test: about 970 checks, many of them against the
+That writes `bin\Helix.exe` and runs the self-test: about 960 checks, many of them against the
 seven real pod pictures in `samples/` (player and tribe names painted out). The build fails if
 any check does.
 
