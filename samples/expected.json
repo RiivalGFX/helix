@@ -1,0 +1,9 @@
+[
+ {"file":"1.png","name":"YUTYRANNUS","level":350,"species":"X-YUTYRANNUS","sex":"M","w":[54,61,50,66,56,60],"m":[2,0,0,0,0,0]},
+ {"file":"2.png","name":"YUTYRANNUS","level":343,"species":"X-YUTYRANNUS","sex":"M","w":[54,61,50,57,56,60],"m":[2,0,0,2,0,0]},
+ {"file":"3.png","name":"MANAGARMR","level":309,"species":"MANAGARMR","sex":"M","w":[57,41,65,51,42,46],"m":[2,2,0,0,0,2]},
+ {"file":"4.png","name":"MANAGARMR","level":305,"species":"MANAGARMR","sex":"M","w":[57,41,65,51,42,46],"m":[2,0,0,0,0,0]},
+ {"file":"5.png","name":"ROCKDRAKE","level":369,"species":"ROCK DRAKE","sex":"M","w":[56,57,72,57,62,64],"m":[0,0,0,0,0,0]},
+ {"file":"6.png","name":"ROCKDRAKE","level":345,"species":"ROCK DRAKE","sex":"F","w":[61,57,48,57,54,67],"m":[0,0,0,0,0,0]},
+ {"file":"7.png","name":"ROCKDRAKE","level":366,"species":"ROCK DRAKE","sex":"F","w":[61,57,72,57,54,64],"m":[0,0,0,0,0,0]}
+]
