@@ -29,6 +29,7 @@ You don't have to take that on trust. The whole program is the C# in `src/`, abo
 ## Where it works
 
 - Windows 10 or 11, with a text-reading (OCR) language installed. English Windows has one.
+  So far it has been built and tested on one Windows 10 PC at 1920 x 1080.
 - Servers with the TBS mod. Its pod screen shows W, T and M boxes beside every stat, and those
   boxes are what Helix reads. A server without the mod does not show them, so the scan cannot
   read its pods.
@@ -43,8 +44,8 @@ Nothing to install. Helix compiles with the C# compiler that is part of Windows.
        powershell -ExecutionPolicy Bypass -File build.ps1
 
 That writes `bin\Helix.exe` and runs the self-test: about 960 checks, many of them against the
-seven real pod pictures in `samples/` (player and tribe names painted out). The build fails if
-any check does.
+seven real pod pictures in `samples/` (player and tribe names painted out). If a check fails the
+build says which one; the exe is still written, so read the report before you use it.
 
 ## Use it
 
